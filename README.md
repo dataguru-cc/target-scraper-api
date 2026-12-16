@@ -69,153 +69,215 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "tcin": "string",
-  "dpci": "string",
-  "upc": "string",
-  "title": "string",
+  "tcin": "85978609",
+  "dpci": "057-10-8384",
+  "upc": "195950543698",
+  "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
   "brand": {
-    "name": "string",
-    "id": "1234567890",
-    "canonical_url": "https://example.com/..."
+    "name": "Apple",
+    "id": "5y3ej",
+    "canonical_url": "https://www.target.com/b/apple/-/N-5y3ej"
   },
-  "url": "https://example.com/...",
+  "url": "https://www.target.com/p/ap2022-true-wireless-bluetooth-headphones/-/A-85978609",
   "breadcrumbs": [
-    "string"
+    "Target",
+    "Electronics & Tech",
+    "Headphones",
+    "Earbuds",
+    "Wireless Earbuds"
   ],
   "category": {
-    "parent_category_id": "1234567890",
-    "name": "string",
+    "parent_category_id": "fxg7i",
+    "name": "Wireless Earbuds",
     "breadcrumbs": [
       {
-        "canonical_url": "https://example.com/...",
-        "category_id": "1234567890",
-        "name": "string"
+        "canonical_url": "/",
+        "category_id": "root",
+        "name": "target"
+      },
+      {
+        "canonical_url": "/c/electronics/-/N-5xtg6",
+        "category_id": "5xtg6",
+        "name": "Electronics & Tech"
       }
     ]
   },
   "price": {
-    "formatted_current_price": "string",
-    "formatted_comparison_price": "string",
-    "current_retail_min": 0.0,
-    "current_retail_max": 0.0,
-    "reg_retail": 0.0,
-    "price_type": "string",
+    "formatted_current_price": "$149.99",
+    "formatted_comparison_price": "$249.99",
+    "current_retail_min": 149.99,
+    "current_retail_max": 249.99,
+    "reg_retail": 249.99,
+    "price_type": "sale",
     "currency": "USD",
-    "on_sale": false
+    "on_sale": true
   },
   "rating": {
-    "average": 0.0,
-    "count": 0,
-    "distribution": {},
+    "average": 3.95,
+    "count": 2950,
+    "distribution": {
+      "rating1": 654,
+      "rating2": 76,
+      "rating3": 74,
+      "rating4": 129,
+      "rating5": 2017
+    },
     "secondary_averages": [
-      {}
+      {
+        "id": "display",
+        "label": "display",
+        "range": 5,
+        "type": "RATING",
+        "value": 4.19
+      },
+      {
+        "id": "ease of use",
+        "label": "ease of use",
+        "range": 5,
+        "type": "RATING",
+        "value": 4.19
+      }
     ]
   },
   "reviews": {
-    "review_count": 0,
-    "recommended_count": 0,
-    "not_recommended_count": 0,
-    "recommended_percentage": 0,
-    "guest_reviews_summary": "string",
-    "pros": [
-      "string"
-    ],
-    "cons": [
-      "string"
-    ],
-    "overall_sentiment": "string"
+    "review_count": 1078,
+    "recommended_count": 460,
+    "not_recommended_count": 211,
+    "recommended_percentage": 68,
+    "guest_reviews_summary": "Guests describe these earbuds as a versatile companion for music, podcasts, calls, workouts, commuting, studying, and everyday listening. Reviews highlight customizable ear tips, immersive audio, noise control, Apple device integration, and a compact charging case. Experiences with fit, sound, battery life, and reliability vary, so guests may want to consider their ear shape and preferred…",
+    "pros": [],
+    "cons": [],
+    "overall_sentiment": "mixed"
   },
   "badges": [
-    "string"
+    "Rarely returned",
+    "Bestseller",
+    "Noise canceling;True wireless;USB-C"
   ],
   "description": {
-    "headline": "string",
+    "headline": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
     "bullet_descriptions": [
-      "string"
+      "Weight: .1 Pounds",
+      "Product Model: Apple AirPods Pro 3",
+      "Water Resistance: Sweat-Resistant",
+      "Ear Cushion Material: Silicone",
+      "Electronics Features: Live Translation, Volume Control, Wireless Charging, Adjustable Ear Buds"
     ],
     "soft_bullets": [
-      "string"
+      "WORLD’S BEST IN-EAR ACTIVE NOISE CANCELLATION—Reduces up to 2x more unwanted noise than AirPods Pro 2 so you can stay fully immersed in the moment.¹",
+      "BREAKTHROUGH AUDIO PERFORMANCE—Experience breathtaking, three-dimensional audio with AirPods Pro 3. A new acoustic architecture delivers transformed bass, detailed clarity so you can hear every instrument, and stunningly vivid vocals.",
+      "HEART RATE SENSING—Built-in heart rate sensing lets you track your heart rate and calories burned for up to 50 different workout types.² With iPhone, you have access to the Move ring, step count, and the new Workout Buddy,⁶ powered by Apple Intelligence.⁷",
+      "LIVE TRANSLATION—Communicate across languages using Live Translation,³ enabled by Apple Intelligence.⁷ EXTENDED BATTERY LIFE—Get up to 8 hours of listening time with Active Noise Cancellation on a single charge.⁸ Or up to 10 hours in Transparency using the Hearing Aid feature.⁹",
+      "SECURE IN-EAR FIT—All-new ear tips, now in five sizes, provide a more secure, personalized fit and better audio performance across the board.⁴"
     ],
-    "downstream_description": "string",
-    "downstream_description_html": "string"
+    "downstream_description": "AirPods Pro 3. Up to 2x more Active Noise Cancellation than AirPods Pro 2.¹ Now with heart rate sensing,² Live Translation,³ longer battery life,⁴ and advancements in hearing health.⁵ Redesigned for a more secure fit.⁴Legal¹Testing conducted by Apple in July 2025 using AirPods Pro 3 paired with iPhone 16 with prerelease AirPods firmware and iOS 26. Noise reduction was tested in accordance with…",
+    "downstream_description_html": "AirPods Pro 3. Up to 2x more Active Noise Cancellation than AirPods Pro 2.¹ Now with heart rate sensing,² Live Translation,³ longer battery life,⁴ and advancements in hearing health.⁵ Redesigned for a more secure fit.⁴<br /><br />Legal<br />¹Testing conducted by Apple in July 2025 using AirPods Pro 3 paired with iPhone 16 with prerelease AirPods firmware and iOS 26. Noise reduction was tested in…"
   },
-  "specifications": {},
+  "specifications": {
+    "Weight": ".1 Pounds",
+    "Product Model": "Apple AirPods Pro 3",
+    "Water Resistance": "Sweat-Resistant",
+    "Ear Cushion Material": "Silicone",
+    "Electronics Features": "Live Translation, Volume Control, Wireless Charging, Adjustable Ear Buds",
+    "Connection Type": "USB-C",
+    "Wireless Technology": "Bluetooth",
+    "Package Quantity": "1",
+    "Model name": "AirPods Pro 3",
+    "Noise Canceling": "Noise Canceling",
+    "Microphone": "Built-In Microphone",
+    "Wireless Type": "True Wireless",
+    "Metrics Measured": "Heart Rate",
+    "Battery": "1 Non-Universal Lithium Ion, Required, Installed",
+    "Warranty": "1 Year Limited Warranty. To obtain a copy of the manufacturer's or supplier's warranty for this item prior to purchasing the item, please call Target Guest Services at 1-800-591-3869"
+  },
   "wellness_attributes": [
     {
-      "name": "string",
-      "description": "string",
-      "badge_url": "https://example.com/..."
+      "name": "Bluetooth",
+      "description": "A technology that allows devices to communicate with each other without cables or wires",
+      "badge_url": "https://target.scene7.com/is/image/Target/GUEST_9c3369a7-9e1c-4f62-becb-f0fb4cd9cd68"
+    },
+    {
+      "name": "Noise Canceling",
+      "description": "Reduces unwanted sounds using active noise control.",
+      "badge_url": "https://target.scene7.com/is/image/Target/GUEST_97642833-da6d-4c8e-9860-d4a6cda62970"
+    },
+    {
+      "name": "Built-In Microphone",
+      "description": "Comes with a microphone that is used for recording",
+      "badge_url": "https://target.scene7.com/is/image/Target/GUEST_69e6bc10-ff55-4e62-9c7d-737e2c21b3b1"
     }
   ],
   "images": {
-    "primary_image": "string",
+    "primary_image": "https://target.scene7.com/is/image/Target/GUEST_d1b8c229-751b-430b-a0fb-521d7777a784",
     "alternate_images": [
-      "string"
+      "https://target.scene7.com/is/image/Target/GUEST_112e8d78-a07c-4a8a-a841-85fc9ec74750",
+      "https://target.scene7.com/is/image/Target/GUEST_f3a125f2-334a-4871-b713-054555de7b1c",
+      "https://target.scene7.com/is/image/Target/GUEST_1e10dacb-0d59-4b16-a0eb-563db99c6296",
+      "https://target.scene7.com/is/image/Target/GUEST_24793365-6060-45b1-a188-f871585a1356",
+      "https://target.scene7.com/is/image/Target/GUEST_77209af3-fde3-4d42-bd11-ddb36f624924"
     ],
     "all_images": [
-      "string"
+      "https://target.scene7.com/is/image/Target/GUEST_d1b8c229-751b-430b-a0fb-521d7777a784",
+      "https://target.scene7.com/is/image/Target/GUEST_112e8d78-a07c-4a8a-a841-85fc9ec74750",
+      "https://target.scene7.com/is/image/Target/GUEST_f3a125f2-334a-4871-b713-054555de7b1c",
+      "https://target.scene7.com/is/image/Target/GUEST_1e10dacb-0d59-4b16-a0eb-563db99c6296",
+      "https://target.scene7.com/is/image/Target/GUEST_24793365-6060-45b1-a188-f871585a1356"
     ]
   },
   "videos": [
     {
-      "video_title": "string",
-      "video_url": "https://example.com/...",
-      "thumbnail_url": "https://example.com/...",
-      "duration": "string",
-      "mime_type": "string",
+      "video_title": "AC+ for Headphones (2025)",
+      "video_url": "https://target.scene7.com/is/content/Target/GUEST_7ef6e6d3-ed28-4804-b70e-3f5925e35efd",
+      "thumbnail_url": "https://target.scene7.com/is/image/Target/GUEST_7ef6e6d3-ed28-4804-b70e-3f5925e35efd",
+      "duration": "42s",
+      "mime_type": "video/mp4",
       "captions": [
-        "string"
+        "https://target.scene7.com/is/content/Target/GUEST_678f8b29-6e53-457c-868f-3ca44db06cae"
+      ]
+    },
+    {
+      "video_title": "AC+ for AirPods Sept 2025",
+      "video_url": "https://target.scene7.com/is/content/Target/GUEST_2ecb556a-1e75-44e6-8641-86141c8a1507",
+      "thumbnail_url": "https://target.scene7.com/is/image/Target/GUEST_2ecb556a-1e75-44e6-8641-86141c8a1507",
+      "duration": "44s",
+      "mime_type": "video/mp4",
+      "captions": [
+        "https://target.scene7.com/is/content/Target/GUEST_52426522-bbd0-45dd-ba71-777a311e7899"
       ]
     }
   ],
   "variants": {
     "children_count": 0,
-    "children": [
-      {
-        "tcin": "string",
-        "title": "string",
-        "dpci": "string",
-        "upc": "string",
-        "variation_name": "string",
-        "variation_value": "string",
-        "formatted_price": "string",
-        "current_retail": 0.0,
-        "reg_retail": 0.0,
-        "primary_image": "string",
-        "buy_url": "https://example.com/..."
-      }
-    ],
-    "variation_hierarchy": [
-      "string"
-    ]
+    "children": [],
+    "variation_hierarchy": []
   },
-  "protection_plans": [
-    {
-      "tcin": "string",
-      "title": "string",
-      "price": "string",
-      "bullets": [
-        "string"
-      ]
-    }
-  ],
+  "protection_plans": [],
   "promotions": [
     {
-      "promotion_id": "1234567890",
-      "description": "string",
-      "promotion_class": "string",
-      "channel": "string",
+      "promotion_id": "128784202",
+      "description": "Apple AirPods Pro 3 Wireless Earbuds with ANC",
+      "promotion_class": "No Discount",
+      "channel": "online_and_store",
+      "circle_offer": false
+    },
+    {
+      "promotion_id": "584387474",
+      "description": "Get the AirPods Pro 3 starting at $24/mo.",
+      "promotion_class": "No Discount",
+      "channel": "online_and_store",
       "circle_offer": false
     }
   ],
   "shipping_and_returns": {
-    "return_policy_message": "string",
-    "return_policy_url": "https://example.com/...",
-    "cart_add_on_threshold": 0.0,
-    "handling": {}
+    "return_policy_message": "This item must be returned within 14 days of the date it was purchased in store, delivered to the guest, delivered by a Shipt shopper, or picked up by the guest.",
+    "return_policy_url": "https://www.target.com/help/articles/returns-exchanges/returns",
+    "cart_add_on_threshold": 35.0,
+    "handling": {
+      "import_designation_description": "Imported"
+    }
   },
   "availability": {
-    "in_stock": false,
+    "in_stock": true,
     "is_limited_time_offer": false,
     "fast_selling": false
   },
@@ -263,39 +325,136 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
-  "source": "string",
+  "query": "airpods",
+  "total_results": 24,
+  "returned_results": 24,
+  "source": "target_web_api",
   "results": [
     {
-      "tcin": "string",
-      "title": "string",
-      "brand": "string",
-      "url": "https://example.com/...",
+      "tcin": "80585769",
+      "title": "Apple AirPods Max 2 - Midnight",
+      "brand": "Apple",
+      "url": "https://www.target.com/p/apple-airpods-max-160-2-160-midnight/-/A-80585769",
       "price": {
-        "formatted_current_price": "string",
-        "formatted_comparison_price": "string",
-        "current_retail": 0.0,
-        "reg_retail": 0.0,
-        "price_type": "string",
+        "formatted_current_price": "$499.99",
+        "formatted_comparison_price": "$549.99",
+        "current_retail": 499.99,
+        "reg_retail": 549.99,
+        "price_type": "sale",
+        "currency": "USD",
+        "on_sale": true
+      },
+      "rating": 3.63,
+      "reviews_count": 162,
+      "image": "https://target.scene7.com/is/image/Target/GUEST_42c8aea9-c986-478e-97cb-9c900c281931",
+      "badges": [],
+      "bullet_descriptions": [
+        "Weight: .85 Pounds",
+        "Product Model: Apple AirPods Max 2 (2026)",
+        "Water Resistance: No Water Resistance Rating",
+        "Ear Cushion Material: Textile",
+        "Electronics Condition: New"
+      ],
+      "specifications": {
+        "Weight": ".85 Pounds",
+        "Product Model": "Apple AirPods Max 2 (2026)",
+        "Water Resistance": "No Water Resistance Rating",
+        "Ear Cushion Material": "Textile",
+        "Electronics Condition": "New",
+        "Electronics Features": "Siri Built-in, Volume Control, Built-In Microphone, In-Ear Speaker",
+        "Connection Type": "USB-C",
+        "Wireless Technology": "Bluetooth",
+        "Package Quantity": "1",
+        "Compatible With": "Apple iOS",
+        "Voice assistant built-in": "Siri Built-in",
+        "Model name": "AirPods Max 2",
+        "Noise Canceling": "Noise Canceling",
+        "Microphone": "Built-In Microphone",
+        "Maximum Battery Charge Life": "20 Hours",
+        "Wireless Type": "True Wireless",
+        "Battery": "1 Lithium Ion, Required, Installed",
+        "Warranty": "1 Year Limited Warranty. To obtain a copy of the manufacturer's or supplier's warranty for this item prior to purchasing the item, please call Target Guest Services at 1-800-591-3869"
+      },
+      "dpci": "057-10-1513",
+      "upc": "",
+      "in_stock": true
+    },
+    {
+      "tcin": "85811372",
+      "title": "AppleCare+ for Airpods 2-Year Accidental Damage Coverage",
+      "brand": "Apple",
+      "url": "https://www.target.com/p/applecare-for-airpods-2-year-accidental-damage-coverage/-/A-85811372",
+      "price": {
+        "formatted_current_price": "$29.00",
+        "formatted_comparison_price": "",
+        "current_retail": 29.0,
+        "reg_retail": 29.0,
+        "price_type": "reg",
         "currency": "USD",
         "on_sale": false
       },
-      "rating": 0.0,
-      "reviews_count": 0,
-      "image": "string",
-      "badges": [
-        "string"
-      ],
+      "rating": 3.0,
+      "reviews_count": 6,
+      "image": "https://target.scene7.com/is/image/Target/GUEST_95b0fe01-f1c1-48fa-9161-1a17fbd4318a",
+      "badges": [],
       "bullet_descriptions": [
-        "string"
+        "Benefits: Protect Your Device With Coverage From Apple",
+        "Support: Online",
+        "Includes: Unlimited Repairs for Accidental Damage",
+        "Minimum Qualifying Item Price: 1",
+        "Maximum Qualifying Item Price: 3000"
       ],
-      "specifications": {},
-      "dpci": "string",
-      "upc": "string",
-      "fulfillment": "string",
-      "in_stock": false
+      "specifications": {
+        "Benefits": "Protect Your Device With Coverage From Apple",
+        "Support": "Online",
+        "Includes": "Unlimited Repairs for Accidental Damage",
+        "Minimum Qualifying Item Price": "1",
+        "Maximum Qualifying Item Price": "3000",
+        "Service plan type": "AppleCare+",
+        "Number of years protected": "2 Years"
+      },
+      "dpci": "262-05-2427",
+      "upc": "",
+      "in_stock": true
+    },
+    {
+      "tcin": "1012000071",
+      "title": "Vena For Apple Airpods 5 Case Cover, Airpods 4 Case Cover with Lock & Phone Stand Compatible with AirPods Case 4th Gen Wireless Charging, Clear Black",
+      "brand": "Vena",
+      "url": "https://www.target.com/p/vena-for-airpods-4-case-cover-tpu-with-auto-open-lock-compatible-with-apple-airpods-case-4th-generation-airpods-gen-4-case-clear-black/-/A-1012000071",
+      "price": {
+        "formatted_current_price": "$12.99",
+        "formatted_comparison_price": "$17.32",
+        "current_retail": 12.99,
+        "reg_retail": 17.32,
+        "price_type": "sale",
+        "currency": "USD",
+        "on_sale": true
+      },
+      "rating": 4.2,
+      "reviews_count": 5,
+      "image": "https://target.scene7.com/is/image/Target/GUEST_59c2f0e9-7b45-4cee-88eb-8716aa12b059",
+      "badges": [],
+      "bullet_descriptions": [
+        "Model Compatibility: Apple AirPods 5, Apple AirPods 5 with Wireless Charging Case, Apple AirPods 4, Apple AirPods 4 with Active Noise Cancellation",
+        "Dimensions (Overall): 1.17 inches (H) x 2.4 inches (W) x 2.07 inches (D)",
+        "Weight: .06 pounds",
+        "Electronics Features: Lightweight Design, Wireless Charging",
+        "Compatible With: Apple AirPods 5, Apple AirPods 5 with Wireless Charging Case, Apple AirPods 4, Apple AirPods 4 with Active Noise Cancellation"
+      ],
+      "specifications": {
+        "Model Compatibility": "Apple AirPods 5, Apple AirPods 5 with Wireless Charging Case, Apple AirPods 4, Apple AirPods 4 with Active Noise Cancellation",
+        "Dimensions (Overall)": "1.17 inches (H) x 2.4 inches (W) x 2.07 inches (D)",
+        "Weight": ".06 pounds",
+        "Electronics Features": "Lightweight Design, Wireless Charging",
+        "Compatible With": "Apple AirPods 5, Apple AirPods 5 with Wireless Charging Case, Apple AirPods 4, Apple AirPods 4 with Active Noise Cancellation",
+        "Package Quantity": "1",
+        "Battery": "No Battery Used",
+        "Warranty": "Lifetime Limited Warranty. To obtain a copy of the manufacturer's or supplier's warranty for this item prior to purchasing the item, please call Target Guest Services at 1-800-591-3869"
+      },
+      "dpci": "",
+      "upc": "",
+      "in_stock": true
     }
   ],
   "_metadata": {
